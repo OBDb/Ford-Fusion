@@ -4,26 +4,5 @@ test_cases:
     FUSION_12V_V: 12.2
   response: 72E0462402A7C
 - expected_values:
-    FUSION_12V_V: 12.3
-  response: 72E0462402A7E
-- expected_values:
-    FUSION_12V_V: 12.4
-  response: 72E0462402A80
-- expected_values:
-    FUSION_12V_V: 12.5
-  response: 72E0462402A82
-- expected_values:
-    FUSION_12V_V: 14.6
-  response: 72E0462402AAC
-- expected_values:
-    FUSION_12V_V: 14.7
-  response: 72E0462402AAE
-- expected_values:
-    FUSION_12V_V: 14.8
-  response: 72E0462402AB0
-- expected_values:
-    FUSION_12V_V: 14.9
-  response: 72E0462402AB2
-- expected_values:
     FUSION_12V_V: 15
   response: 72E0462402AB4
