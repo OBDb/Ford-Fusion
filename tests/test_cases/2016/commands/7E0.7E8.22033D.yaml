@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22033D
+test_cases:
+- expected_values:
+    FUSION_MASS_AIRFLOW_SENS: 1996
+  response: 7E80562033D1F30
+- expected_values:
+    FUSION_MASS_AIRFLOW_SENS: 2237
+  response: 7E80562033D22F4
+- expected_values:
+    FUSION_MASS_AIRFLOW_SENS: 2331
+  response: 7E80562033D246C
+- expected_values:
+    FUSION_MASS_AIRFLOW_SENS: 2392.25
+  response: 7E80562033D2561
+- expected_values:
+    FUSION_MASS_AIRFLOW_SENS: 2409.5
+  response: 7E80562033D25A6
+- expected_values:
+    FUSION_MASS_AIRFLOW_SENS: 2645.5
+  response: 7E80562033D2956
+- expected_values:
+    FUSION_MASS_AIRFLOW_SENS: 3058
+  response: 7E80562033D2FC8
+- expected_values:
+    FUSION_MASS_AIRFLOW_SENS: 3086.25
+  response: 7E80562033D3039
+- expected_values:
+    FUSION_MASS_AIRFLOW_SENS: 3508.75
+  response: 7E80562033D36D3
+- expected_values:
+    FUSION_MASS_AIRFLOW_SENS: 4385.75
+  response: 7E80562033D4487

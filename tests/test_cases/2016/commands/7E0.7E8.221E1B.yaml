@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221E1B
+test_cases:
+- expected_values:
+    FUSION_ACT_OUTPUT_SHFT_SPD: 0
+  response: 7E805621E1B0000
+- expected_values:
+    FUSION_ACT_OUTPUT_SHFT_SPD: 86.75
+  response: 7E805621E1B015B
+- expected_values:
+    FUSION_ACT_OUTPUT_SHFT_SPD: 929
+  response: 7E805621E1B0E84
+- expected_values:
+    FUSION_ACT_OUTPUT_SHFT_SPD: 993.5
+  response: 7E805621E1B0F86
+- expected_values:
+    FUSION_ACT_OUTPUT_SHFT_SPD: 1034.25
+  response: 7E805621E1B1029
+- expected_values:
+    FUSION_ACT_OUTPUT_SHFT_SPD: 1066.5
+  response: 7E805621E1B10AA
+- expected_values:
+    FUSION_ACT_OUTPUT_SHFT_SPD: 1109.5
+  response: 7E805621E1B1156
+- expected_values:
+    FUSION_ACT_OUTPUT_SHFT_SPD: 1225.25
+  response: 7E805621E1B1325

@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221E14
+test_cases:
+- expected_values:
+    FUSION_ACT_TQ_CONV_SLIP: 3.25
+  response: 7E805621E14000D
+- expected_values:
+    FUSION_ACT_TQ_CONV_SLIP: 8.5
+  response: 7E805621E140022
+- expected_values:
+    FUSION_ACT_TQ_CONV_SLIP: 10
+  response: 7E805621E140028
+- expected_values:
+    FUSION_ACT_TQ_CONV_SLIP: 15.5
+  response: 7E805621E14003E
+- expected_values:
+    FUSION_ACT_TQ_CONV_SLIP: 31
+  response: 7E805621E14007C
+- expected_values:
+    FUSION_ACT_TQ_CONV_SLIP: 37.25
+  response: 7E805621E140095
+- expected_values:
+    FUSION_ACT_TQ_CONV_SLIP: 488.75
+  response: 7E805621E1407A3
+- expected_values:
+    FUSION_ACT_TQ_CONV_SLIP: 722
+  response: 7E805621E140B48
+- expected_values:
+    FUSION_ACT_TQ_CONV_SLIP: 758.5
+  response: 7E805621E140BDA
+- expected_values:
+    FUSION_ACT_TQ_CONV_SLIP: 784
+  response: 7E805621E140C40
