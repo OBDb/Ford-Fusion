@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    FUSION_BAT_V_7E0: 13.993
+  response: 7E80562F44236A9
+- expected_values:
+    FUSION_BAT_V_7E0: 14.094
+  response: 7E80562F442370E
+- expected_values:
+    FUSION_BAT_V_7E0: 14.145
+  response: 7E80562F4423741
+- expected_values:
+    FUSION_BAT_V_7E0: 14.171
+  response: 7E80562F442375B
+- expected_values:
+    FUSION_BAT_V_7E0: 14.196
+  response: 7E80562F4423774
+- expected_values:
+    FUSION_BAT_V_7E0: 14.222
+  response: 7E80562F442378E
