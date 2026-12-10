@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221E13
+test_cases:
+- expected_values:
+    FUSION_ACT_TURBINE_SHFT_SPD: 0
+  response: 7E805621E130000
+- expected_values:
+    FUSION_ACT_TURBINE_SHFT_SPD: 767.75
+  response: 7E805621E130BFF
+- expected_values:
+    FUSION_ACT_TURBINE_SHFT_SPD: 2448.5
+  response: 7E805621E132642
