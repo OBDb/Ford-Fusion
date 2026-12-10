@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
-    FUSION_BAT_V_7E0: 14.828
-  response: 7E80562F44239EC
+    FUSION_BAT_V_7E0: 13.036
+  response: 7E80562F44232EC
 - expected_values:
     FUSION_BAT_V_7E0: 15.103
   response: 7E80562F4423AFF
