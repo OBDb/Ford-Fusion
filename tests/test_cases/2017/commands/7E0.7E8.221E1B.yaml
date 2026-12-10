@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221E1B
+test_cases:
+- expected_values:
+    FUSION_ACT_OUTPUT_SHFT_SPD: 0
+  response: 7E805621E1B0000
+- expected_values:
+    FUSION_ACT_OUTPUT_SHFT_SPD: 2687
+  response: 7E805621E1B29FC
+- expected_values:
+    FUSION_ACT_OUTPUT_SHFT_SPD: 3271.25
+  response: 7E805621E1B331D

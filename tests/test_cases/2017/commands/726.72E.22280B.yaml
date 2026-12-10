@@ -1,0 +1,62 @@
+command_id: 726.72E.22280B
+test_cases:
+- expected_values:
+    FUSION_TYRE_T: 18
+  response: |-
+    72E100C62280B353CF0
+    72E219A03023A06E500
+- expected_values:
+    FUSION_TYRE_T: 22
+  response: |-
+    72E100C62280B358B39
+    72E210502763E06D000
+- expected_values:
+    FUSION_TYRE_T: 28
+  response: |-
+    72E100C62280B35D54C
+    72E2133029E44066900
+- expected_values:
+    FUSION_TYRE_T: 23
+  response: |-
+    72E100C62280B35D561
+    72E21F802A33F063F00
+- expected_values:
+    FUSION_TYRE_T: null
+  response: |-
+    72E100C62280B370A37
+    72E21F002D0FF461600
+- expected_values:
+    FUSION_TYRE_T: -23
+  response: |-
+    72E100C62280B60891B
+    72E21A00262114B8A00
+- expected_values:
+    FUSION_TYRE_T: 87
+  response: |-
+    72E100C62280B60891B
+    72E21A002677F4BF900
+- expected_values:
+    FUSION_TYRE_T: 19
+  response: |-
+    72E100C62280B60891B
+    72E21A0028F3BC63800
+- expected_values:
+    FUSION_TYRE_T: 5
+  response: |-
+    72E100C62280B608BF7
+    72E217302582D869000
+- expected_values:
+    FUSION_TYRE_T: -35
+  response: |-
+    72E100C62280B608BF8
+    72E217C0280054B3F00
+- expected_values:
+    FUSION_TYRE_T: 23
+  response: |-
+    72E100C62280B608BF8
+    72E217C028A3FC6F600
+- expected_values:
+    FUSION_TYRE_T: 20
+  response: |-
+    72E100C62280B6C7C32
+    72E21DD02A83C461100
