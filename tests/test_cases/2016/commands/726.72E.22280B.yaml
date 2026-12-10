@@ -4,7 +4,22 @@ test_cases:
     FUSION_TYRE_T: null
   response: |-
     72E100C62280B35E7E3
-    72E21650334FF462C00
+    72E21650325FF461700
+- expected_values:
+    FUSION_TYRE_T: 27
+  response: |-
+    72E100C62280B35E7E3
+    72E2165032F43066000
+- expected_values:
+    FUSION_TYRE_T: 32
+  response: |-
+    72E100C62280B35E7E3
+    72E2165033E48066800
+- expected_values:
+    FUSION_TYRE_T: 28
+  response: |-
+    72E100C62280B372F4E
+    72E2185033E44063900
 - expected_values:
     FUSION_TYRE_T: 34
   response: |-
@@ -20,3 +35,8 @@ test_cases:
   response: |-
     72E100C62280B372F65
     72E218B033448065800
+- expected_values:
+    FUSION_TYRE_T: 26
+  response: |-
+    72E100C62280B372F66
+    72E218E032042065200
