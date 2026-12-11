@@ -4,8 +4,8 @@ test_cases:
     FUSION_ACT_TQ_CONV_SLIP: 0
   response: 7E805621E140000
 - expected_values:
-    FUSION_ACT_TQ_CONV_SLIP: -6
-  response: 7E805621E14FFE8
+    FUSION_ACT_TQ_CONV_SLIP: -53.75
+  response: 7E805621E14FF29
 - expected_values:
     FUSION_ACT_TQ_CONV_SLIP: -0.25
   response: 7E805621E14FFFF
