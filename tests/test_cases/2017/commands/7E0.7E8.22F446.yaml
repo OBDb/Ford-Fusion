@@ -10,5 +10,8 @@ test_cases:
     FUSION_AAT_7E0: 8
   response: 7E80462F44630
 - expected_values:
+    FUSION_AAT_7E0: 9
+  response: 7E80462F44631
+- expected_values:
     FUSION_AAT_7E0: 10
   response: 7E80462F44632

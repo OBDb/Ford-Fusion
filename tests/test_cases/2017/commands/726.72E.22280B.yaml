@@ -26,6 +26,11 @@ test_cases:
     72E100C62280B370A37
     72E21F002D0FF461600
 - expected_values:
+    FUSION_TYRE_T: 17
+  response: |-
+    72E100C62280B608593
+    72E2103026C39044400
+- expected_values:
     FUSION_TYRE_T: -23
   response: |-
     72E100C62280B60891B
@@ -51,10 +56,25 @@ test_cases:
     72E100C62280B608BF8
     72E217C0280054B3F00
 - expected_values:
+    FUSION_TYRE_T: 24
+  response: |-
+    72E100C62280B608BF8
+    72E217C028540C6F600
+- expected_values:
     FUSION_TYRE_T: 23
   response: |-
     72E100C62280B608BF8
     72E217C028A3FC6F600
+- expected_values:
+    FUSION_TYRE_T: -29
+  response: |-
+    72E100C62280B6BA27C
+    72E210E04150B4BCE00
+- expected_values:
+    FUSION_TYRE_T: 73
+  response: |-
+    72E100C62280B6BA284
+    72E214C0546716BF100
 - expected_values:
     FUSION_TYRE_T: 20
   response: |-

@@ -4,5 +4,5 @@ test_cases:
     FUSION_CYL_HEAD_T_7E0_2: 25
   response: 7E80462F40541
 - expected_values:
-    FUSION_CYL_HEAD_T_7E0_2: 88
-  response: 7E80462F40580
+    FUSION_CYL_HEAD_T_7E0_2: 91
+  response: 7E80462F40583
