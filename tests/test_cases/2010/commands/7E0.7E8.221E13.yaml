@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221E13
+test_cases:
+- expected_values:
+    FUSION_ACT_TURBINE_SHFT_SPD: 0
+  response: 7E805621E130000
+- expected_values:
+    FUSION_ACT_TURBINE_SHFT_SPD: 1196
+  response: 7E805621E1312B0
+- expected_values:
+    FUSION_ACT_TURBINE_SHFT_SPD: 1390.25
+  response: 7E805621E1315B9
+- expected_values:
+    FUSION_ACT_TURBINE_SHFT_SPD: 1433
+  response: 7E805621E131664
+- expected_values:
+    FUSION_ACT_TURBINE_SHFT_SPD: 1457.75
+  response: 7E805621E1316C7
+- expected_values:
+    FUSION_ACT_TURBINE_SHFT_SPD: 1502.25
+  response: 7E805621E131779
+- expected_values:
+    FUSION_ACT_TURBINE_SHFT_SPD: 1724.5
+  response: 7E805621E131AF2
+- expected_values:
+    FUSION_ACT_TURBINE_SHFT_SPD: 1780
+  response: 7E805621E131BD0
+- expected_values:
+    FUSION_ACT_TURBINE_SHFT_SPD: 1967
+  response: 7E805621E131EBC

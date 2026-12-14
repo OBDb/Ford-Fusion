@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    FUSION_APP1_V: 0.77246
+  response: '7E8056209140317'
+- expected_values:
+    FUSION_APP1_V: 0.77441
+  response: '7E8056209140319'
+- expected_values:
+    FUSION_APP1_V: 1.19141
+  response: 7E80562091404C4
+- expected_values:
+    FUSION_APP1_V: 1.21094
+  response: 7E80562091404D8
+- expected_values:
+    FUSION_APP1_V: 1.54395
+  response: 7E805620914062D
+- expected_values:
+    FUSION_APP1_V: 1.63672
+  response: 7E805620914068C
