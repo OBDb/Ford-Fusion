@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2203C0
+test_cases:
+- expected_values:
+    FUSION_MIS_MON_STAT: 0
+  response: 7E8046203C019
+- expected_values:
+    FUSION_MIS_MON_STAT: 0
+  response: 7E8046203C027
+- expected_values:
+    FUSION_MIS_MON_STAT: 0
+  response: 7E8046203C065
+- expected_values:
+    FUSION_MIS_MON_STAT: 1
+  response: 7E8046203C085
+- expected_values:
+    FUSION_MIS_MON_STAT: 1
+  response: 7E8046203C087
+- expected_values:
+    FUSION_MIS_MON_STAT: 1
+  response: 7E8046203C0CC
+- expected_values:
+    FUSION_MIS_MON_STAT: 1
+  response: 7E8046203C0CF
+- expected_values:
+    FUSION_MIS_MON_STAT: 1
+  response: 7E8046203C0DA
+- expected_values:
+    FUSION_MIS_MON_STAT: 1
+  response: 7E8046203C0E9
+- expected_values:
+    FUSION_MIS_MON_STAT: 1
+  response: 7E8046203C0F2

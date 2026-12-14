@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22F405
+test_cases:
+- expected_values:
+    FUSION_CYL_HEAD_T_7E0_2: 39
+  response: 7E80462F4054F
+- expected_values:
+    FUSION_CYL_HEAD_T_7E0_2: 46
+  response: 7E80462F40556
+- expected_values:
+    FUSION_CYL_HEAD_T_7E0_2: 52
+  response: 7E80462F4055C
+- expected_values:
+    FUSION_CYL_HEAD_T_7E0_2: 63
+  response: 7E80462F40567
+- expected_values:
+    FUSION_CYL_HEAD_T_7E0_2: 64
+  response: 7E80462F40568
+- expected_values:
+    FUSION_CYL_HEAD_T_7E0_2: 72
+  response: 7E80462F40570
+- expected_values:
+    FUSION_CYL_HEAD_T_7E0_2: 77
+  response: 7E80462F40575
+- expected_values:
+    FUSION_CYL_HEAD_T_7E0_2: 79
+  response: 7E80462F40577
+- expected_values:
+    FUSION_CYL_HEAD_T_7E0_2: 83
+  response: 7E80462F4057B
