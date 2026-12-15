@@ -4,5 +4,5 @@ test_cases:
     FUSION_FLI_7E0: 18.82353
   response: 7E80462F42F30
 - expected_values:
-    FUSION_FLI_7E0: 98.03922
-  response: 7E80462F42FFA
+    FUSION_FLI_7E0: 98.43137
+  response: 7E80462F42FFB
