@@ -1,0 +1,32 @@
+command_id: 726.72E.22280B
+test_cases:
+- expected_values:
+    FUSION_TYRE_T: 27
+  response: |-
+    72E100C62280B352895
+    72E21C3028F4346D100
+- expected_values:
+    FUSION_TYRE_T: 30
+  response: |-
+    72E100C62280B3528A6
+    72E2156028A46467700
+- expected_values:
+    FUSION_TYRE_T: 30
+  response: |-
+    72E100C62280B3528A6
+    72E2156028F46467800
+- expected_values:
+    FUSION_TYRE_T: 31
+  response: |-
+    72E100C62280B3528A6
+    72E2156028F47467900
+- expected_values:
+    FUSION_TYRE_T: 31
+  response: |-
+    72E100C62280B3528B4
+    72E2139027647466500
+- expected_values:
+    FUSION_TYRE_T: 31
+  response: |-
+    72E100C62280B3528B4
+    72E2139028547466800

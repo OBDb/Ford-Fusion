@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220466
+test_cases:
+- expected_values:
+    FUSION_TIP_DES_ABS: 14.08591
+  response: 7E80562046631BB
+- expected_values:
+    FUSION_TIP_DES_ABS: 15.57738
+  response: 7E80562046636FF
+- expected_values:
+    FUSION_TIP_DES_ABS: 15.86173
+  response: '7E8056204663800'
+- expected_values:
+    FUSION_TIP_DES_ABS: 23.37547
+  response: '7E8056204665287'

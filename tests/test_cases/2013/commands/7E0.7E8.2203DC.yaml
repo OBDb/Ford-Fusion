@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2203DC
+test_cases:
+- expected_values:
+    FUSION_HPFP_DES: 2760
+  response: 7E8056203DC0114
+- expected_values:
+    FUSION_HPFP_DES: 7670
+  response: 7E8056203DC02FF
+- expected_values:
+    FUSION_HPFP_DES: 7680
+  response: 7E8056203DC0300
+- expected_values:
+    FUSION_HPFP_DES: 10290
+  response: 7E8056203DC0405

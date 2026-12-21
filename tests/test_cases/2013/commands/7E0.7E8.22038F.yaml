@@ -7,5 +7,8 @@ test_cases:
     FUSION_ECT: 79.98438
   response: 7E80562038F13FF
 - expected_values:
-    FUSION_ECT: 80.125
-  response: 7E80562038F1408
+    FUSION_ECT: 92.04688
+  response: 7E80562038F1703
+- expected_values:
+    FUSION_ECT: 96.29688
+  response: 7E80562038F1813
