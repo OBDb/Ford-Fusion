@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220461
+test_cases:
+- expected_values:
+    FUSION_CAT: -36.71875
+  response: 7E80562046100D2
+- expected_values:
+    FUSION_CAT: -32.01562
+  response: 7E80562046101FF
+- expected_values:
+    FUSION_CAT: -27.90625
+  response: '7E8056204610306'

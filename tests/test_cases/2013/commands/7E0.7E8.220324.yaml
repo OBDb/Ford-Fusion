@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220324
+test_cases:
+- expected_values:
+    FUSION_HPFP_V: 0.84066
+  response: 7E80562032400AC
+- expected_values:
+    FUSION_HPFP_V: 1.24145
+  response: 7E80562032400FE
+- expected_values:
+    FUSION_HPFP_V: 2.50733
+  response: '7E8056203240201'

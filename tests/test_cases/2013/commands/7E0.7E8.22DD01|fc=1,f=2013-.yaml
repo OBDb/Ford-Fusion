@@ -4,11 +4,14 @@ test_cases:
     FUSION_ODO: 248965
   response: 7E80662DD0103CC85
 - expected_values:
-    FUSION_ODO: 249100
-  response: 7E80662DD0103CD0C
-- expected_values:
-    FUSION_ODO: 249302
-  response: 7E80662DD0103CDD6
-- expected_values:
     FUSION_ODO: 255323
   response: 7E80662DD0103E55B
+- expected_values:
+    FUSION_ODO: 276441
+  response: 7E80662DD010437D9
+- expected_values:
+    FUSION_ODO: 276478
+  response: 7E80662DD010437FE
+- expected_values:
+    FUSION_ODO: 276480
+  response: 7E80662DD01043800

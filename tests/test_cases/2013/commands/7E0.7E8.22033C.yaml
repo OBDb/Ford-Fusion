@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22033C
+test_cases:
+- expected_values:
+    FUSION_TIP_V: 1.63574
+  response: 7E80562033C014F
+- expected_values:
+    FUSION_TIP_V: 2.41699
+  response: 7E80562033C01EF
+- expected_values:
+    FUSION_TIP_V: 2.6123
+  response: 7E80562033C0217

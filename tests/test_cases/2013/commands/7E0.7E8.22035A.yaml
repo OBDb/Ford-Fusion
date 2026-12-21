@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22035A
+test_cases:
+- expected_values:
+    FUSION_BARO_V: 3.92473
+  response: 7E80562035A0323
+- expected_values:
+    FUSION_BARO_V: 3.99804
+  response: 7E80562035A0332

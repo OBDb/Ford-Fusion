@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220548
+test_cases:
+- expected_values:
+    FUSION_LPFP_ACT: 54.89804
+  response: 7E80562054802F5
+- expected_values:
+    FUSION_LPFP_ACT: 74.11597
+  response: 7E80562054803FE
+- expected_values:
+    FUSION_LPFP_ACT: 74.33354
+  response: '7E8056205480401'

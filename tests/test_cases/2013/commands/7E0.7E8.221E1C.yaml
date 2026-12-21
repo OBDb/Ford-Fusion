@@ -10,5 +10,5 @@ test_cases:
     FUSION_TOT_7E0: 47.8125
   response: 7E805621E1C02FD
 - expected_values:
-    FUSION_TOT_7E0: 64.375
-  response: 7E805621E1C0406
+    FUSION_TOT_7E0: 89.125
+  response: 7E805621E1C0592
