@@ -10,6 +10,9 @@ test_cases:
     FUSION_12V_SOC: 70
   response: '72E0462402846'
 - expected_values:
+    FUSION_12V_SOC: 71
+  response: '72E0462402847'
+- expected_values:
     FUSION_12V_SOC: 74
   response: 72E046240284A
 - expected_values:
