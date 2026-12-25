@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2203BA
+test_cases:
+- expected_values:
+    FUSION_AAT_V: 4.06647
+  response: 7E8056203BA0340
+- expected_values:
+    FUSION_AAT_V: 4.16422
+  response: 7E8056203BA0354
+- expected_values:
+    FUSION_AAT_V: 4.20821
+  response: 7E8056203BA035D
+- expected_values:
+    FUSION_AAT_V: 4.22287
+  response: 7E8056203BA0360
