@@ -1,8 +1,8 @@
 command_id: 726.72E.222816|fc=1
 test_cases:
 - expected_values:
-    FUSION_TP_RL: 29.95
-  response: '72E056228160257'
+    FUSION_TP_RL: 29.55
+  response: 72E05622816024F
 - expected_values:
     FUSION_TP_RL: 37.4
   response: 72E0562281602EC
