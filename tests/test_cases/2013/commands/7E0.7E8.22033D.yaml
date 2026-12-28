@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.22033D
 test_cases:
 - expected_values:
-    FUSION_MASS_AIRFLOW_SENS: 4854.25
-  response: 7E80562033D4BD9
+    FUSION_MASS_AIRFLOW_SENS: 2298.75
+  response: 7E80562033D23EB
+- expected_values:
+    FUSION_MASS_AIRFLOW_SENS: 3968.25
+  response: 7E80562033D3E01
+- expected_values:
+    FUSION_MASS_AIRFLOW_SENS: 4926
+  response: 7E80562033D4CF8
+- expected_values:
+    FUSION_MASS_AIRFLOW_SENS: 7194
+  response: 7E80562033D7068
